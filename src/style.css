@@ -4,7 +4,8 @@
 	font-weight: 400;
 
 	color: #222;
-	background-color: #ffffff;
+	background-color: #0a0a12; /* dark everywhere, including the bounce at the top/bottom */
+	overscroll-behavior: none; /* stop the page from bouncing past the top/bottom */
 
 	font-synthesis: none;
 	text-rendering: optimizeLegibility;
@@ -26,7 +27,6 @@ body {
 header {
 	display: flex;
 	justify-content: flex-end;
-	background-color: #673ab8;
 }
 
 header nav {
@@ -34,7 +34,7 @@ header nav {
 }
 
 header a {
-	color: #fff;
+
 	padding: 0.75rem;
 	text-decoration: none;
 }
@@ -65,6 +65,5 @@ main {
 @media (prefers-color-scheme: dark) {
 	:root {
 		color: #ccc;
-		background-color: #41d8bf;
 	}
 }
